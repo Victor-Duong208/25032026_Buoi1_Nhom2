@@ -1,0 +1,4 @@
+SDK_1.0.3_NUCLEO-F401RE-20260325T013837Z-3-001/SDK_1.0.3_NUCLEO-F401RE/shared/Utilities/utilities.o: \
+ C:/Users/Vinh/Downloads/SDK/SDK_1.0.3_NUCLEO-F401RE-20260325T013837Z-3-001/SDK_1.0.3_NUCLEO-F401RE/shared/Utilities/utilities.c \
+ C:/Users/Vinh/Downloads/SDK/SDK_1.0.3_NUCLEO-F401RE-20260325T013837Z-3-001/SDK_1.0.3_NUCLEO-F401RE/shared/Utilities/utilities.h
+C:/Users/Vinh/Downloads/SDK/SDK_1.0.3_NUCLEO-F401RE-20260325T013837Z-3-001/SDK_1.0.3_NUCLEO-F401RE/shared/Utilities/utilities.h:
