@@ -1,0 +1,21 @@
+10:06:30 **** Incremental Build of configuration Debug for project Project_dau_tien ****
+make -j12 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DNUCLEO_F401RE -DSTM32 -DSTM32F401RETx -DSTM32F4 -c -I"C:/Users/Vinh/Downloads/SDK/SDK_1.0.3_NUCLEO-F401RE-20260325T013837Z-3-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include" -I"C:/Users/Vinh/Downloads/SDK/SDK_1.0.3_NUCLEO-F401RE-20260325T013837Z-3-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/inc" -I"C:/Users/Vinh/Downloads/SDK/SDK_1.0.3_NUCLEO-F401RE-20260325T013837Z-3-001/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/button" -I"C:/Users/Vinh/Downloads/SDK/SDK_1.0.3_NUCLEO-F401RE-20260325T013837Z-3-001/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/buzzer" -I"C:/Users/Vinh/Downloads/SDK/SDK_1.0.3_NUCLEO-F401RE-20260325T013837Z-3-001/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/led" -I"C:/Users/Vinh/Downloads/SDK/SDK_1.0.3_NUCLEO-F401RE-20260325T013837Z-3-001/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/rtos" -I"C:/Users/Vinh/Downloads/SDK/SDK_1.0.3_NUCLEO-F401RE-20260325T013837Z-3-001/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/sensor" -I"C:/Users/Vinh/Downloads/SDK/SDK_1.0.3_NUCLEO-F401RE-20260325T013837Z-3-001/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/serial" -I"C:/Users/Vinh/Downloads/SDK/SDK_1.0.3_NUCLEO-F401RE-20260325T013837Z-3-001/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/ucglib" -I"C:/Users/Vinh/Downloads/SDK/SDK_1.0.3_NUCLEO-F401RE-20260325T013837Z-3-001/SDK_1.0.3_NUCLEO-F401RE/shared/Utilities" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+../Src/main.c: In function 'main':
+../Src/main.c:9:5: warning: implicit declaration of function 'SystemCoreClockUpdate' [-Wimplicit-function-declaration]
+    9 |     SystemCoreClockUpdate();    // cấp clock
+      |     ^~~~~~~~~~~~~~~~~~~~~
+arm-none-eabi-gcc -o "Project_dau_tien.elf" @"objects.list"  -llibraries -mcpu=cortex-m4 -T"D:\Buoi1_Nhom2\Project_dau_tien\STM32F401RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Project_dau_tien.map" -Wl,--gc-sections -static -L"C:\Users\Vinh\Downloads\SDK\SDK_1.0.3_NUCLEO-F401RE-20260325T013837Z-3-001\SDK_1.0.3_NUCLEO-F401RE\lib_stm" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Project_dau_tien.elf
+ 
+arm-none-eabi-size  Project_dau_tien.elf 
+arm-none-eabi-objdump -h -S Project_dau_tien.elf  > "Project_dau_tien.list"
+   text	   data	    bss	    dec	    hex	filename
+  15240	     40	   6264	  21544	   5428	Project_dau_tien.elf
+Finished building: default.size.stdout
+ 
+Finished building: Project_dau_tien.list
+ 
+
+10:06:31 Build Finished. 0 errors, 1 warnings. (took 500ms)
+
